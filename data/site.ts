@@ -206,7 +206,7 @@ export const site = {
     {
       title: "¿Para qué sirve el flúor?",
       paragraphs: [
-        "El flúor cumple un papel fundamental en la prevención de las caries. Ayuda a fortalecer el esmalte dental, favorece la reparación de lesiones iniciales y aumenta la resistencia de los dientes frente a los ácidos que pueden dañarlos. Su uso regular y adecuado contribuye a mantener una sonrisa sana y protegida.",
+        "El flúor cumple un papel fundamental en la prevención de la caries. Ayuda a fortalecer el esmalte dental, favorece la reparación de lesiones iniciales y aumenta la resistencia de los dientes frente a los ácidos que pueden dañarlos. Su uso regular y adecuado contribuye a mantener una sonrisa sana y protegida.",
       ],
     },
     {
