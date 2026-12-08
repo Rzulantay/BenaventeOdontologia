@@ -30,7 +30,7 @@ export const metadata: Metadata = {
         url: "/images/bo-atencion.jpg",
         width: 1800,
         height: 1200,
-        alt: "Atención odontológica en BŌ Odontología",
+        alt: "Atención odontológica en BO Odontología",
       },
     ],
   },

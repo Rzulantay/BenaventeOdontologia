@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 /*
- * Paleta BŌ Odontología
+ * Paleta BO Odontología
  * paper / ivory  : fondos claros cálidos
  * ink            : carbón del logotipo
  * cafe           : café arena oscuro (acentos y cursivas)
@@ -523,7 +523,7 @@ h2 {
   flex: 0 0 auto;
 }
 
-/* ---------- Tarjetas desplegables (tratamientos, Nota BŌ) ---------- */
+/* ---------- Tarjetas desplegables (tratamientos, Nota BO) ---------- */
 
 .treatments-section {
   padding: 110px 0 0;
@@ -696,7 +696,7 @@ h2 {
   line-height: 1.7;
 }
 
-/* ---------- BŌ Empresas ---------- */
+/* ---------- BO Empresas ---------- */
 
 .companies-section {
   padding: 110px 0;
@@ -882,7 +882,7 @@ h2 {
   flex: 0 0 auto;
 }
 
-/* ---------- Detrás de BŌ ---------- */
+/* ---------- Detrás de BO ---------- */
 
 .behind {
   padding: 110px 0;
@@ -907,7 +907,7 @@ h2 {
   background: var(--linen);
 }
 
-/* ---------- Nota BŌ ---------- */
+/* ---------- Nota BO ---------- */
 
 .notes-section {
   padding: 110px 0;

@@ -148,7 +148,7 @@ export function TreatmentsSection() {
                 <a
                   className="text-link"
                   href={whatsappLink(
-                    `Hola, me gustaría consultar por ${treatment.title.toLowerCase()} en BŌ Odontología.`,
+                    `Hola, me gustaría consultar por ${treatment.title.toLowerCase()} en BO Odontología.`,
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -220,7 +220,7 @@ export function CompaniesSection() {
               Programa de beneficios
             </span>
             <h2>
-              BŌ <em>empresas</em>
+              BO <em>empresas</em>
             </h2>
           </div>
           <p className="companies-lead">
@@ -231,7 +231,7 @@ export function CompaniesSection() {
           <div className="companies-media">
             <Image
               src="/images/bo-clinica.jpg"
-              alt="Box de atención de BŌ Odontología"
+              alt="Box de atención de BO Odontología"
               fill
               sizes="(max-width: 760px) 100vw, 50vw"
               className="cover-image"
@@ -304,7 +304,7 @@ export function CompaniesSection() {
                 </p>
                 <p>
                   Ofrece a tus colaboradores un beneficio que contribuya a su
-                  salud y bienestar. En BŌ Odontología queremos acompañarte en
+                  salud y bienestar. En BO Odontología queremos acompañarte en
                   este compromiso.
                 </p>
               </div>
@@ -333,7 +333,7 @@ export function BehindSection() {
           {site.professional} · {site.role}
         </span>
         <h2>
-          Detrás de <em>BŌ</em>
+          Detrás de <em>BO</em>
         </h2>
         {site.behind.map((paragraph) => (
           <p className="body-copy" key={paragraph.slice(0, 24)}>
@@ -373,7 +373,7 @@ export function NotesSection() {
               Educación en salud oral
             </span>
             <h2>
-              Nota <em>BŌ</em>
+              Nota <em>BO</em>
             </h2>
           </div>
           <p>
@@ -411,7 +411,7 @@ export function HelpSection() {
           Estamos aquí para <em>ayudarte</em>
         </h2>
         <p className="body-copy">
-          En BŌ Odontología queremos acompañarte en el cuidado de tu sonrisa. Si
+          En BO Odontología queremos acompañarte en el cuidado de tu sonrisa. Si
           tienes dudas sobre nuestros tratamientos o deseas agendar una
           evaluación, estaremos encantados de orientarte.
         </p>

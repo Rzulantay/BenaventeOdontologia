@@ -7,12 +7,12 @@ export function whatsappLink(message?: string) {
 }
 
 export const site = {
-  name: "BŌ Odontología",
+  name: "BO Odontología",
   professional: "Sebastián Benavente Navea",
   role: "Cirujano dentista",
   tagline: "La expresión del arte en cada sonrisa.",
   description:
-    "BŌ Odontología: salud, estética y funcionalidad en tratamientos dentales personalizados. Operatoria, blanqueamiento, limpieza, rehabilitación, carillas directas y tratamiento periodontal en Concón.",
+    "BO Odontología: salud, estética y funcionalidad en tratamientos dentales personalizados. Operatoria, blanqueamiento, limpieza, rehabilitación, carillas directas y tratamiento periodontal en Concón.",
   introduction:
     "Salud, estética y funcionalidad en cada tratamiento. Una odontología personalizada, cercana y atenta a los detalles que marcan la diferencia.",
   email: "benavente.sn@gmail.com",
@@ -30,20 +30,20 @@ export const site = {
   instagram: "https://www.instagram.com/Od.Sbenavente",
   messages: {
     booking:
-      "Hola, me gustaría agendar una evaluación en BŌ Odontología.",
+      "Hola, me gustaría agendar una evaluación en BO Odontología.",
     companies:
-      "Hola, represento a una empresa y me gustaría solicitar una propuesta del programa BŌ Empresas.",
+      "Hola, represento a una empresa y me gustaría solicitar una propuesta del programa BO Empresas.",
   },
   navigation: [
     { label: "Filosofía", href: "#filosofia" },
     { label: "Tratamientos", href: "#tratamientos" },
     { label: "Empresas", href: "#empresas" },
-    { label: "Detrás de BŌ", href: "#detras-de-bo" },
-    { label: "Nota BŌ", href: "#nota-bo" },
+    { label: "Detrás de BO", href: "#detras-de-bo" },
+    { label: "Nota BO", href: "#nota-bo" },
     { label: "Contacto", href: "#contacto" },
   ],
   philosophy: [
-    "En BŌ Odontología creemos que cada sonrisa merece una mirada única. Nuestra propuesta nace de integrar salud, estética y funcionalidad, con una especial atención al diseño, la armonía y los detalles que marcan la diferencia. Combinamos conocimiento clínico y criterio estético para desarrollar tratamientos personalizados, buscando resultados naturales y equilibrados.",
+    "En BO Odontología creemos que cada sonrisa merece una mirada única. Nuestra propuesta nace de integrar salud, estética y funcionalidad, con una especial atención al diseño, la armonía y los detalles que marcan la diferencia. Combinamos conocimiento clínico y criterio estético para desarrollar tratamientos personalizados, buscando resultados naturales y equilibrados.",
     "Nos distingue una forma de trabajar que prioriza la precisión, la dedicación y la cercanía. Escuchamos, comprendemos las expectativas y cuidamos cada etapa del proceso, porque creemos que una buena experiencia es tan importante como el resultado final.",
   ],
   values: ["Precisión", "Dedicación", "Cercanía", "Naturalidad"],
@@ -105,7 +105,7 @@ export const site = {
   ],
   companies: {
     intro: [
-      "En BŌ Odontología creemos que el bienestar de las personas comienza con el acceso a una atención de salud de calidad.",
+      "En BO Odontología creemos que el bienestar de las personas comienza con el acceso a una atención de salud de calidad.",
       "Por eso, desarrollamos alianzas con empresas que buscan incorporar beneficios odontológicos para sus trabajadores y sus familias, acercando la atención dental a su vida cotidiana.",
     ],
     alliance: [
@@ -131,7 +131,7 @@ export const site = {
       },
     ],
     whyIntro:
-      "Incorporar beneficios relacionados con la salud es una forma de demostrar compromiso con las personas que forman parte de tu organización. La alianza con BŌ Odontología permite:",
+      "Incorporar beneficios relacionados con la salud es una forma de demostrar compromiso con las personas que forman parte de tu organización. La alianza con BO Odontología permite:",
     why: [
       "Ampliar la propuesta de beneficios para tus trabajadores.",
       "Contribuir al bienestar y cuidado de su salud.",
@@ -143,9 +143,9 @@ export const site = {
       "Nuestro programa está dirigido a empresas, emprendimientos y organizaciones que buscan incorporar beneficios de salud para sus equipos de trabajo. Trabajamos con organizaciones de distintos tamaños, adaptando las condiciones de cada alianza a sus características y necesidades.",
   },
   behind: [
-    "BŌ nace de una visión personal de la odontología: una práctica donde el conocimiento clínico, la sensibilidad estética y la atención a los detalles se encuentran.",
+    "BO nace de una visión personal de la odontología: una práctica donde el conocimiento clínico, la sensibilidad estética y la atención a los detalles se encuentran.",
     "Como cirujano dentista, me interesa desarrollar una odontología que considere a cada paciente de manera integral, entendiendo sus necesidades y buscando soluciones que equilibren salud, función y estética.",
-    "BŌ representa esa forma de trabajar y el compromiso de construir una experiencia de atención cercana, personalizada y en constante desarrollo.",
+    "BO representa esa forma de trabajar y el compromiso de construir una experiencia de atención cercana, personalizada y en constante desarrollo.",
   ],
   notes: [
     {
