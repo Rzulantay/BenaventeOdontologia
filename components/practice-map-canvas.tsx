@@ -1,8 +1,15 @@
 "use client";
 
-import { MapContainer, Marker, Popup, TileLayer } from "react-leaflet";
+import { useEffect } from "react";
+import { MapContainer, Marker, Popup, TileLayer, useMap } from "react-leaflet";
 import { divIcon } from "leaflet";
-import { site } from "@/data/site";
+import type { PracticeLocation } from "@/data/site";
+import { practiceLocations } from "@/data/site";
+
+type PracticeMapCanvasProps = {
+  selectedLocation: PracticeLocation;
+  onSelectLocation: (location: PracticeLocation) => void;
+};
 
 const locationIcon = divIcon({
   className: "practice-map-leaflet-icon",
@@ -12,30 +19,52 @@ const locationIcon = divIcon({
   popupAnchor: [0, -32],
 });
 
-export default function PracticeMapCanvas() {
-  const { latitude, longitude, zoom } = site.mapLocation;
+function MapFocus({ location }: { location: PracticeLocation }) {
+  const map = useMap();
 
+  useEffect(() => {
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    map.flyTo([location.latitude, location.longitude], 12, {
+      duration: reduceMotion ? 0 : 0.6,
+    });
+  }, [location, map]);
+
+  return null;
+}
+
+export default function PracticeMapCanvas({
+  selectedLocation,
+  onSelectLocation,
+}: PracticeMapCanvasProps) {
   return (
     <MapContainer
-      center={[latitude, longitude]}
-      zoom={zoom}
-      minZoom={10}
+      center={[selectedLocation.latitude, selectedLocation.longitude]}
+      zoom={12}
+      minZoom={5}
       maxZoom={18}
       scrollWheelZoom={false}
-      aria-label={`Mapa de ubicación de ${site.name}`}
+      aria-label="Mapa de las zonas de atención"
     >
       <TileLayer
         attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
         url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
         maxZoom={19}
       />
-      <Marker position={[latitude, longitude]} icon={locationIcon}>
-        <Popup>
-          <strong>{site.name}</strong>
-          <br />
-          {site.address.street}, {site.address.city}
-        </Popup>
-      </Marker>
+      <MapFocus location={selectedLocation} />
+      {practiceLocations.map((location) => (
+        <Marker
+          position={[location.latitude, location.longitude]}
+          icon={locationIcon}
+          key={location.id}
+          eventHandlers={{ click: () => onSelectLocation(location) }}
+        >
+          <Popup>
+            <strong>{location.name}</strong>
+            <br />
+            {location.detail}
+          </Popup>
+        </Marker>
+      ))}
     </MapContainer>
   );
 }

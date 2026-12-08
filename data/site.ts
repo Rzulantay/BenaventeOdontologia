@@ -1,3 +1,52 @@
+export type PracticeLocation = {
+  id: string;
+  name: string;
+  detail: string;
+  mapsQuery: string;
+  latitude: number;
+  longitude: number;
+};
+
+// Zonas de atención (coordenadas a nivel de ciudad, aproximadas).
+export const practiceLocations: PracticeLocation[] = [
+  {
+    id: "concon",
+    name: "Concón",
+    detail: "Reñaca Norte 265, Concón",
+    mapsQuery: "Reñaca Norte 265, Concón, Chile",
+    latitude: -32.923,
+    longitude: -71.527,
+  },
+  {
+    id: "renaca",
+    name: "Reñaca",
+    detail: "Zona de atención aproximada",
+    mapsQuery: "Reñaca, Viña del Mar, Chile",
+    latitude: -32.9797,
+    longitude: -71.5436,
+  },
+  {
+    id: "vina-del-mar",
+    name: "Viña del Mar",
+    detail: "Zona de atención aproximada",
+    mapsQuery: "Viña del Mar, Chile",
+    latitude: -33.0246,
+    longitude: -71.5518,
+  },
+  {
+    id: "ovalle",
+    name: "Ovalle",
+    detail: "Zona de atención aproximada",
+    mapsQuery: "Ovalle, Chile",
+    latitude: -30.6011,
+    longitude: -71.199,
+  },
+];
+
+export function mapsLink(query: string) {
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+}
+
 const whatsappNumber = "56984553536";
 
 /** Builds a wa.me link with an optional pre-filled message. */
@@ -23,12 +72,6 @@ export const site = {
     city: "Concón",
     region: "Valparaíso",
     country: "CL",
-  },
-  // Punto referencial del sector Reñaca Norte / Concón. Ajustar con el pin exacto de la consulta.
-  mapLocation: {
-    latitude: -32.9605,
-    longitude: -71.5445,
-    zoom: 15,
   },
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=" +

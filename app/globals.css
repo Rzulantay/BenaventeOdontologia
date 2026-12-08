@@ -1089,6 +1089,49 @@ h2 {
   font-size: 13px;
 }
 
+.map-location-list {
+  margin-bottom: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.map-location-button {
+  min-height: 40px;
+  padding: 6px 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid rgba(250, 250, 248, 0.25);
+  background: transparent;
+  color: #e7e3db;
+  font-family: var(--sans);
+  font-size: 13px;
+  cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+
+.map-location-button:hover {
+  border-color: var(--cafe-light);
+}
+
+.map-location-selected {
+  border-color: var(--cafe-light);
+  background: var(--cafe-light);
+  color: var(--ink);
+}
+
+.map-location-pin {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--cafe-light);
+}
+
+.map-location-selected .map-location-pin {
+  background: var(--ink);
+}
+
 .map-attribution {
   margin: 10px 0 0;
   color: #aaa59c;
