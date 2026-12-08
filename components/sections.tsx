@@ -29,7 +29,6 @@ export function HeroSection() {
           Armonía que <em>se ve.</em>
         </h1>
         <p className="hero-tagline">{site.tagline}</p>
-        <p className="hero-description">{site.introduction}</p>
         <div className="hero-actions">
           <a
             className="button button-dark"
@@ -131,12 +130,9 @@ export function TreatmentsSection() {
           </p>
         </div>
         <div className="card-grid">
-          {site.treatments.map((treatment, index) => (
+          {site.treatments.map((treatment) => (
             <details className="disclosure-card" key={treatment.title} name="tratamiento">
               <summary>
-                <span className="card-number">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
                 <span className="card-heading">
                   <span className="card-title">{treatment.title}</span>
                   <span className="card-summary">{treatment.summary}</span>
