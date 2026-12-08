@@ -24,6 +24,12 @@ export const site = {
     region: "Valparaíso",
     country: "CL",
   },
+  // Punto referencial del sector Reñaca Norte / Concón. Ajustar con el pin exacto de la consulta.
+  mapLocation: {
+    latitude: -32.9605,
+    longitude: -71.5445,
+    zoom: 15,
+  },
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=" +
     encodeURIComponent("Reñaca Norte 265, Concón, Chile"),

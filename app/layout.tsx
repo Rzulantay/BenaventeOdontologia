@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import "leaflet/dist/leaflet.css";
 import "./globals.css";
 import { site } from "@/data/site";
 import { SiteHeader } from "@/components/site-header";

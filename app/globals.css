@@ -1005,6 +1005,106 @@ h2 {
   line-height: 1.7;
 }
 
+.contact-map {
+  display: flex;
+  flex-direction: column;
+}
+
+.practice-map {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  color: var(--ink);
+}
+
+.practice-map-frame {
+  position: relative;
+  flex: 1;
+  min-height: 420px;
+  overflow: hidden;
+  border: 1px solid var(--line-light);
+  background: #e8e5de;
+}
+
+.practice-map-frame .leaflet-container {
+  position: absolute;
+  inset: 0;
+  background: #e8e5de;
+  font-family: var(--sans);
+  z-index: 0;
+}
+
+.practice-map-frame .map-chip {
+  z-index: 500;
+}
+
+.practice-map-leaflet-icon {
+  border: 0;
+  background: transparent;
+}
+
+.practice-map-pin {
+  position: absolute;
+  left: 4px;
+  top: 2px;
+  width: 22px;
+  height: 22px;
+  border: 2px solid white;
+  border-radius: 50% 50% 50% 0;
+  background: var(--cafe);
+  box-shadow: 0 1px 5px rgba(46, 46, 46, 0.45);
+  transform: rotate(-45deg);
+}
+
+.practice-map-pin::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  border-radius: 50%;
+  background: white;
+}
+
+.practice-map-frame .leaflet-popup-content-wrapper,
+.practice-map-frame .leaflet-popup-tip {
+  background: var(--paper);
+  border-radius: var(--radius);
+}
+
+.practice-map-frame .leaflet-popup-content {
+  margin: 10px 14px;
+  color: var(--ink);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.practice-map-loading {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: #6b6660;
+  font-size: 13px;
+}
+
+.map-attribution {
+  margin: 10px 0 0;
+  color: #aaa59c;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.map-attribution a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.map-attribution a:hover {
+  color: white;
+}
+
 .contact-media {
   position: relative;
   min-height: 420px;
@@ -1304,6 +1404,10 @@ h2 {
     flex-direction: column;
     align-items: flex-start;
     gap: 30px;
+  }
+
+  .practice-map-frame {
+    min-height: 320px;
   }
 
   .contact-media {

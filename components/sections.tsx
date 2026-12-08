@@ -11,6 +11,7 @@ import {
   Plus,
 } from "lucide-react";
 import { site, whatsappLink } from "@/data/site";
+import { PracticeMap } from "@/components/practice-map";
 
 const bookingUrl = whatsappLink(site.messages.booking);
 const companiesUrl = whatsappLink(site.messages.companies);
@@ -481,22 +482,8 @@ export function ContactSection() {
             sensible por mensaje; los revisaremos en tu evaluación.
           </p>
         </div>
-        <div className="contact-media">
-          <Image
-            src="/images/bo-vista.jpg"
-            alt="Vista desde la consulta en Reñaca Norte, con el mar al atardecer"
-            fill
-            sizes="(max-width: 760px) 100vw, 45vw"
-            className="cover-image"
-          />
-          <a
-            className="map-chip"
-            href={site.mapsUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <MapPin size={14} aria-hidden="true" /> Cómo llegar
-          </a>
+        <div className="contact-map">
+          <PracticeMap />
         </div>
       </div>
     </section>
