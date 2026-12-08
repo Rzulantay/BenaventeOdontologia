@@ -1,24 +1,26 @@
 import {
-  AreasSection,
+  BehindSection,
+  CompaniesSection,
   ContactSection,
-  CredentialsSection,
-  ExperienceSection,
-  GallerySection,
+  FirstVisitSection,
+  HelpSection,
   HeroSection,
-  IntroSection,
+  NotesSection,
   PhilosophySection,
+  TreatmentsSection,
 } from "@/components/sections";
 
 export default function HomePage() {
   return (
     <>
       <HeroSection />
-      <IntroSection />
-      <CredentialsSection />
-      <ExperienceSection />
-      <AreasSection />
       <PhilosophySection />
-      <GallerySection />
+      <TreatmentsSection />
+      <FirstVisitSection />
+      <CompaniesSection />
+      <BehindSection />
+      <NotesSection />
+      <HelpSection />
       <ContactSection />
     </>
   );

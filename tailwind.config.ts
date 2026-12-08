@@ -11,9 +11,9 @@ const config: Config = {
       colors: {
         paper: "#FAFAF8",
         ivory: "#F3F0EA",
-        ink: "#303234",
+        ink: "#2E2E2E",
         sand: "#D8C8B5",
-        sage: "#89968A",
+        cafe: "#8B6B4A",
         gold: "#B8A17A",
       },
       fontFamily: {
